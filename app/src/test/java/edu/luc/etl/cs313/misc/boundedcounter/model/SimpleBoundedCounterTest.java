@@ -1,12 +1,12 @@
 package edu.luc.etl.cs313.misc.boundedcounter.model;
 
-import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 
 import edu.luc.etl.cs313.misc.boundedcounter.cli.AbstractCounterTest;
-import org.junit.After;
-import org.junit.Before;
-import org.junit.Test;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
 
 /**
  * Concrete testcase subclass for the default bounded counter implementation.
@@ -20,12 +20,12 @@ public class SimpleBoundedCounterTest extends AbstractCounterTest {
 
   private static final int MAX = 5;
 
-  @Before
+  @BeforeEach
   public void setUp() throws Exception {
     setCounter(new SimpleBoundedCounter(MIN, MAX));
   }
 
-  @After
+  @AfterEach
   public void tearDown() throws Exception {
     setCounter(null);
   }

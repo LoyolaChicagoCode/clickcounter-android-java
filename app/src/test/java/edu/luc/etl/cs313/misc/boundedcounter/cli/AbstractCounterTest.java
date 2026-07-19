@@ -1,9 +1,9 @@
 package edu.luc.etl.cs313.misc.boundedcounter.cli;
 
-import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 /**
  * Testcase superclass for the counter abstraction. Dependency inversion principle (DIP): The client
