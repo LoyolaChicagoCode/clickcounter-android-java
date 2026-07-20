@@ -42,16 +42,7 @@ In IntelliJ: `Run > Run app`
 
 ## Unit tests including out-of-emulator system tests using Robolectric
 
-In IntelliJ:
-
-* Before running tests, in the *Android* view right-click on `edu.luc.etl.cs313 (test)` - `Run Tests in ...`
-* should be one of the visible menu items toward the top, if so, click on that; if `Run Tests in ...` 
-* is not there, go to the next step:
-* Now click `Run > Edit Configurations...` and under `Android JUnit` click on `cs313 in app`
-* On the *Configuration* tab, click the far-right icon in the *Working Directory* row and select 
-* `MODULE_DIR`, then click `OK`
-* *If you do not do this, running the unit tests from the Android view will not work!*
-* Finally, right-click on `edu.luc.etl.cs313 (test)`, then choose `Run Tests in ...`
+In IntelliJ IDEA in the *Android* view under app => java, right-click on `edu.luc.etl.cs313 (test)`, then choose `Run Tests in ...`
 
 You can also use Gradle in a Terminal window:
 
@@ -61,21 +52,9 @@ You can view the resulting test reports in HTML by opening this file in your bro
 
     app/build/reports/tests/testDebugUnitTest/index.html
 
-## Unit test code coverage
-
-In Gradle:
-
-    $ ./gradlew jacocoTestDebugUnitTestReport 
-
-You can view the resulting test reports in HTML by opening this file in your browser:
-
-    app/build/reports/jacoco/jacocoTestDebugUnitTestReport/html/index.html
-
 ## Android instrumentation tests (in-emulator/device system tests)
 
-In IntelliJ:
-
-* In the Android view, right-click on `edu.luc.etl.cs313... (androidTest)`, then choose `Run Tests in 'edu.luc.etc...'`
+In IntelliJ IDEA in the *Android* view under app => java, right-click on `edu.luc.etl.cs313... (androidTest)`, then choose `Run Tests in 'edu.luc.etc...'`
 
 You can also use Gradle in a Terminal window:
 
